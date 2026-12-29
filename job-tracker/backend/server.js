@@ -31,3 +31,5 @@ mongoose.connect(process.env.MONGO_URI)
   .catch((error) => {
     console.log("MongoDB Connection Failed:", error.message);
   });
+  require("dotenv").config();
+  console.log("Mongo URI exists:", !!process.env.MONGO_URI);
