@@ -4,7 +4,7 @@ import Sidebar from "./components/Sidebar";
 import StatsCard from "./components/StatsCard";
 import { useState, useEffect } from "react";
 
-const API_URL = "http://localhost:5000/api/applications";
+const API_URL = "https://job-tracker-latest-0l9a.onrender.com/api/applications";
 
 function App() {
   const [showForm, setShowForm] = useState(false);
